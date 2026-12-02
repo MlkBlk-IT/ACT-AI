@@ -1,7 +1,7 @@
-# Never track local temporary build outputs or archives in git history;
-# attach release/*.zip directly as GitHub Release assets.
+# Never track local temporary build outputs, release archives, or internal campaign drafts in git history.
 *.tmp
 *.log
 .DS_Store
 Thumbs.db
 release/*.zip
+campaign/

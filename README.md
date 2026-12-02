@@ -1,123 +1,135 @@
 <div align="center">
 
-<img src="assets/act-ai-hero.svg" width="100%" alt="ACT-AI — Local-First AI Model Manager & Global AI Intelligence" />
+<img src="assets/act-ai-hero.svg" width="100%" alt="ACT-AI — Local-First AI Model Security, Native MCP & Global AI Intelligence" />
 
 <br/>
 
-**Zero ads · Zero cloud account · Zero mandatory API keys · 100% local SQLite**
+**Audit local models before download · Connect coding agents via native MCP · Zero ads · Zero cloud account**
 
-[![Release](https://img.shields.io/badge/Release-v3.0.0--preview%20(30--Day)-eab308?style=for-the-badge&logo=github&labelColor=091021)](https://github.com/MlkBlk-IT/ACT-AI/releases)
+[![Release](https://img.shields.io/badge/30--Day_Evaluation_Preview-v3.0.0--preview-eab308?style=for-the-badge&logo=github&labelColor=091021)](https://github.com/MlkBlk-IT/ACT-AI/releases)
+[![Expires](https://img.shields.io/badge/Build_Valid_Until-2027--01--01_UTC-64748b?style=for-the-badge&labelColor=091021)](LICENSE)
 [![Platform](https://img.shields.io/badge/Windows_10%2F11_x64-0ea5e9?style=for-the-badge&labelColor=091021)](#system-requirements)
-[![License](https://img.shields.io/badge/Proprietary_Evaluation-64748b?style=for-the-badge&labelColor=091021)](LICENSE)
-[![Telemetry](https://img.shields.io/badge/Zero_Telemetry-22c55e?style=for-the-badge&labelColor=091021)](#privacy--security)
+[![Verify](https://img.shields.io/badge/Network_Audit-Explicitly_Permitted-22c55e?style=for-the-badge&labelColor=091021)](SECURITY.md)
+
+<br/>
+
+<img src="assets/act-ai-preview.gif" width="92%" alt="ACT-AI v3.0.0 Launch Preview Demo" />
 
 </div>
 
 ---
 
-> ### IMPORTANT NOTICE — Preview vs. Full Edition
+> ### Transparent Scope — Read Before Downloading
 >
-> - The screenshots below showcase the **ACT-AI Full Edition** *(currently in private development and **not publicly released yet**)*.
-> - The binary available in **GitHub Releases** (`ACT-AI.exe`) is the **Free Preview (Freemium — 30-day maximum evaluation build)** designed so you can test the core local experience and share feedback.
-> - This repository is **Releases & Documentation Only** (proprietary compiled native binary — no source code is published here).
+> - **Time-Limited Evaluation Preview (Not Permanent Freemium):** `ACT-AI.exe` in GitHub Releases is a **30-day time-limited evaluation trial** built on `2026-12-02` (**expires `2027-01-01` UTC** — anyone downloading later gets the remaining window until `2027-01-01` UTC).
+> - **Verify, Don't Trust Blindly:** This preview is a proprietary, unsigned Windows x64 binary. To resolve the trust paradox honestly, [LICENSE (Section 3)](LICENSE) **explicitly permits network monitoring (Wireshark, Procmon, firewall logs) and VirusTotal scanning**, and [SECURITY.md](SECURITY.md) publishes the **complete list of all outbound domains** and the exact **Grade A–F scoring rubric**.
+> - **This repository is Releases & Documentation Only** (no source code published here).
 
 ---
 
-## Why ACT-AI?
+## Core Differentiators
 
-Keeping up with AI while running models locally usually means juggling 15 browser tabs, multiple runtime folders, manual VRAM math, and unverified Hugging Face repositories.
+Most local AI tools either chat with a model or aggregate news. **ACT-AI** focuses on two high-leverage local workflows inside one Windows desktop app:
 
-**ACT-AI** unifies everything into a single lightweight Windows desktop app (`< 100 MB RAM`, native WebView2 + SQLite WAL/FTS5):
+1. **Pre-Download AI Supply-Chain Firewall (`Grade A–F`)** — Before pulling Hugging Face weights onto your machine, ACT-AI deterministically flags unsafe legacy pickle files (`.bin`/`.pt`/`.ckpt`), executables, custom `.py` (`trust_remote_code`), missing SHA-256 LFS digests, and suspicious Jinja `chat_template` SSTI payloads (including bounded GGUF header inspection). Full transparent rubric in [SECURITY.md](SECURITY.md#3-supply-chain-security-grade-af-scoring-rubric).
+2. **Standalone Local MCP Server (`ACT-AI.exe --mcp`)** — Expose your local verified SQLite AI database directly to **Claude Code, Cursor, Antigravity, or Codex** over JSON-RPC `stdio` (zero external Python required) so your coding agents get fresh AI releases and model specs without burning web-search credits.
 
-1. **Daily Intelligence Brief (5 Simple Points + 27 Languages)** — Cuts through hype across 140+ primary sources on 6 continents (US, Europe, China & Asia, Africa, MENA, LatAm) with offline EN/FR summaries and opt-in translation (including Tamazight `ber` / `ber-Latn`).
-2. **Unified Open-Weights & Cloud Model Hub** — Browse thousands of Hugging Face, Ollama, LM Studio, and OpenRouter models, check exact local **Hardware Fit (RAM / GPU VRAM / MoE)**, pick quantizations (`Q4_K_M`, `IQ4_XS`, `Q8_0`, etc.), and download directly to your local runtimes.
-3. **Supply-Chain Security Audit (`Grade A–F`)** — Flags risky legacy pickle formats (`.bin`, `.pt`, `.ckpt`), suspicious Jinja `chat_template` payloads, and SHA-256 verification before downloading weights.
-4. **Hardware & Local Inference Lab** — Live GPU/CPU/RAM & inference-engine wire (`llama.cpp`, `Ollama`, `LM Studio`, `vLLM`, `SGLang`, `Unsloth`, `MLX`).
-5. **Native Local MCP Server (`ACT-AI.exe --mcp`)** — Connect Claude Code, Cursor, Antigravity, or Codex straight to your local verified AI database without burning web-search credits.
-
----
-
-## Screenshots *(ACT-AI Full Edition — Coming Soon)*
-
-> **Note:** These screenshots were captured from the **Full Edition** of ACT-AI (`v3.0.0`). Some modules visible below (such as Universal AI Stack Auto-Pilot, 1-Click `tok/s` Benchmarker, CycloneDX 1.6 ML-BOM export, Smart Watchlists/Webhooks, and Model Arena) are **reserved for the upcoming Full / Pro Editions** and are not included in the 30-day Free Preview binary.
-
-### 1. Daily Brief & 5-Point Human Summary
-![ACT-AI Daily Brief — Full Edition](screenshots/01-daily-brief.png)
-
-### 2. Visual Command Dashboard *(Full Edition)*
-![ACT-AI Command Dashboard — Full Edition](screenshots/02-command-dashboard.png)
-
-### 3. Open-Weights Model Hub & Multi-Runtime Quantizations
-![ACT-AI Open-Weights Model Hub — Full Edition](screenshots/03-open-weights-hub.png)
-
-### 4. Hardware & Local Inference Lab
-![ACT-AI Hardware & Local Inference Lab — Full Edition](screenshots/04-hardware-lab.png)
-
-### 5. Security, Governance & Supply-Chain Firewall *(Full Edition)*
-![ACT-AI Security & Governance — Full Edition](screenshots/05-security-governance.png)
+**Plus the daily local workflow built around them:**
+- **Unified Model Hub & Real Hardware Fit (`5,890+` open-weights + cloud APIs):** Hugging Face, Ollama, LM Studio, and OpenRouter matched against your actual RAM, dedicated VRAM vs shared iGPU, and MoE parameter sizing (`Q4_K_M`, `IQ4_XS`, `Q8_0`, etc.), with resumable SHA-256 downloads for LM Studio, Ollama, Jan, and `llama.cpp`.
+- **5-Point Daily AI Brief & Global Wire (`140+` primary sources, 6 continents):** US, Europe, China/Asia, Africa, MENA, LatAm + arXiv + hardware/inference releases (`llama.cpp`, `vLLM`, `SGLang`, `Ollama`, `MLX`, `Unsloth`), 100% local SQLite FTS5 (web translation OFF by default).
 
 ---
 
-## What Is Included in the 30-Day Free Preview vs. Upcoming Full & Pro Editions
+## What You Get Today — 30-Day Evaluation Preview (`ACT-AI.exe`)
 
-| Capability | **Free Preview (`v3.0.0-preview`)** | **Full Edition *(Not Yet Released)*** | **Pro / Enterprise *(Roadmap)*** |
+These screenshots were captured directly from the compiled **`v3.0.0-preview`** binary available in Releases:
+
+### 1. Daily Brief & 5-Point Summary (Evaluation Preview)
+![ACT-AI Preview Daily Brief](screenshots/preview-01-brief.png)
+
+### 2. Visual Command Dashboard (Evaluation Preview — locked modules clearly marked)
+![ACT-AI Preview Dashboard](screenshots/preview-02-dashboard.png)
+
+### 3. Open-Weights Model Hub & Multi-Runtime Quantizations (Evaluation Preview)
+![ACT-AI Preview Open-Weights Model Hub](screenshots/preview-03-models.png)
+
+---
+
+## Evaluation Preview vs. Upcoming Full & Pro Editions
+
+| Capability | **Evaluation Preview (`v3.0.0-preview`)** | **Full Edition *(Roadmap)*** | **Pro / Enterprise *(Roadmap)*** |
 |---|:---:|:---:|:---:|
-| **Evaluation Window** | **30 days max** | Unlimited | Subscription / Seat |
-| **5-Point Daily Brief & Global Live Wire (140+ Sources)** | Included | Included | + Real-Time Threat & Policy Radar |
-| **Open-Weights & Cloud/API Model Hub + Hardware Fit** | Included | Included | + Stack Impact Engine |
-| **Multi-Runtime Downloader (LM Studio, Ollama, Jan, llama.cpp)** | Included | Included | + Fleet Allowlists |
+| **Access Model** | **30-day trial (expires `2027-01-01` UTC)** | Permanent license / Free core | Subscription / Seat |
+| **Supply-Chain Security Audit (`Grade A–F`)** | Included (static audit + guardrails) | Full Guardrails + Audit Log | + Personal / Enterprise AI-DLP Proxy |
+| **Native Local MCP Server (`ACT-AI.exe --mcp`)** | Read-Only Preview (3 tools) | Full Local MCP (6 tools) | + MCP Governance & SIEM / OTLP |
+| **Open-Weights & Cloud Hub + Real Hardware Fit** | Included (`5,890+` models) | Included | + Stack Impact Engine |
+| **Multi-Runtime Downloader (LM Studio, Ollama, Jan, llama.cpp)** | Included | Included | + Signed Fleet Allowlists (Intune/GPO) |
+| **5-Point Daily Brief & 140+ Global Sources** | Included | Included | + Real-Time Threat & Policy Radar |
 | **Hardware & Local Inference Lab** | Included | Included | Included |
-| **Basic Supply-Chain Security Trust Grades (`A–F`)** | Included | Full Guardrails + Audit Log | + Personal/Enterprise AI-DLP Proxy |
-| **Native MCP Server (`ACT-AI.exe --mcp`)** | Read-Only Preview (3 tools) | Full Local MCP (6 tools) | + MCP Governance & SIEM/OTLP |
-| **Universal AI Stack Auto-Pilot & Virtual Rig Switcher** | Locked *(Full)* | Included | Included |
-| **1-Click Local `tok/s` Benchmarker & Model Arena (A/B)** | Locked *(Full)* | Included | + 1-Year History & Sync |
-| **CycloneDX 1.6 ML-BOM, Watchlists & Webhooks** | Locked *(Full)* | Included | + Signed Intune/GPO Policies & MSP |
+| **Universal AI Stack Auto-Pilot & Virtual Rig Switcher** | Locked *(Roadmap)* | Included | Included |
+| **1-Click Local `tok/s` Benchmarker & Model Arena (A/B)** | Locked *(Roadmap)* | Included | + 1-Year History & Encrypted Sync |
+| **CycloneDX 1.6 ML-BOM, Smart Watchlists & Webhooks** | Locked *(Roadmap)* | Included | + Multi-Tenant MSP Governance |
 
 ---
 
-## Download & Installation
+## Download, Verify & Run
 
-1. Go to the **[Releases](https://github.com/MlkBlk-IT/ACT-AI/releases)** page and download `ACT-AI-v3.0.0-preview-win64.zip`.
-2. Verify the SHA-256 checksum against `SHA256SUMS.txt` in PowerShell:
+1. Download `ACT-AI-v3.0.0-preview-win64.zip` from **[Releases](https://github.com/MlkBlk-IT/ACT-AI/releases/tag/v3.0.0-preview)**.
+2. Verify the SHA-256 hash against `SHA256SUMS.txt`:
    ```powershell
    Get-FileHash .\ACT-AI-v3.0.0-preview-win64.zip -Algorithm SHA256
    ```
-3. Extract the archive and launch **`ACT-AI.exe`**.
+   Expected (`v3.0.0-preview`): `bfc27822bc967ff5824648b6c90724461ecc8fc9b22d17e87e01921969c2f047`
+3. Extract and launch **`ACT-AI.exe`**.
 
-### Windows SmartScreen Note (Unsigned Preview Binary)
-This early **Free Preview** binary is compiled natively to Windows x64 (`ACT-AI.exe`) and is **not yet Authenticode code-signed** (Azure Artifact Signing is planned for the public v1 release).
-- Windows Defender SmartScreen may display *"Windows protected your PC"*.
-- Click **More info → Run anyway** only after verifying the published `SHA256SUMS.txt` checksum.
-- See [SECURITY.md](SECURITY.md) for our privacy and verification policy.
+### Windows SmartScreen & Independent Auditing
+- **Unsigned Preview Binary:** This preview is **not Authenticode code-signed yet** (Azure Artifact Signing is planned for the v1 public release), so Windows SmartScreen will show *"Windows protected your PC"*.
+- **Verify Independently:** Check the SHA-256 above, scan the zip on VirusTotal, and feel free to inspect all outbound traffic with **Wireshark / Process Monitor** against our complete [Outbound Domain Manifest](SECURITY.md#2-complete-outbound-network-domain-manifest) — explicitly permitted by [LICENSE Section 3](LICENSE).
 
 ---
 
-## System Requirements
+## System Requirements & Measured Footprint
 
 - **OS:** Windows 10 / Windows 11 (64-bit) with WebView2 Runtime (pre-installed on Windows 11)
-- **RAM:** 8 GB+ (ACT-AI itself uses ~60–100 MB RAM; local model inference depends on your own runtimes such as LM Studio, Ollama, Jan, or `llama.cpp`)
-- **Accounts / Keys:** None required
+- **Measured RAM Footprint (Windows 11 x64):**
+  - `ACT-AI.exe` engine process: **`~153 MB` working set** (measured after startup)
+  - Full desktop footprint including Windows WebView2 UI child processes (`msedgewebview2.exe`): **typically `250–400 MB`** depending on OS/WebView2 session. *(Local LLM inference RAM/VRAM depends on your own external runtimes such as Ollama, LM Studio, Jan, or `llama.cpp`.)*
+- **Accounts / API Keys:** None required
 
 ---
 
-## Privacy & Security
+## Roadmap — Upcoming Full Edition *(Not Publicly Released Yet)*
 
-- **100% Local-First:** News index, model catalog, and settings live locally in `%LOCALAPPDATA%\ACT-AI\data\`.
-- **Zero Ads, Zero Sponsors, Zero Telemetry:** No analytics SDKs, no tracking beacons, no background cloud sync.
-- **Opt-In External Translation:** Web translation is **OFF by default**; zero text leaves your machine unless you explicitly enable it or connect a cloud API.
-- **DPAPI Secret Protection:** Optional Hugging Face / GitHub / LLM keys are encrypted on disk using Windows DPAPI.
+The screens below show additional modules already built in the private **Full Edition** branch (excluded from the 30-day Evaluation Preview binary):
+
+<details>
+<summary><b>Preview screenshots of the upcoming Full Edition (Auto-Pilot, CycloneDX ML-BOM, Watchlists, Hardware Lab)</b></summary>
+
+<br/>
+
+#### Full Edition — Visual Command Dashboard + Universal AI Stack Auto-Pilot
+![Full Edition Dashboard](screenshots/02-command-dashboard.png)
+
+#### Full Edition — Security, Governance, CycloneDX 1.6 ML-BOM & Smart Watchlists
+![Full Edition Security & Governance](screenshots/05-security-governance.png)
+
+#### Hardware & Local Inference Lab
+![Hardware & Local Inference Lab](screenshots/04-hardware-lab.png)
+
+</details>
 
 ---
 
 ## Feedback & Bug Reports
 
-This 30-day Free Preview exists to collect real-world feedback before the Full Edition launch:
-- Found a bug? Open a **[Bug Report](https://github.com/MlkBlk-IT/ACT-AI/issues/new?template=bug_report.md)**.
-- Want a feature or macOS/Linux build? Open a **[Feature Request](https://github.com/MlkBlk-IT/ACT-AI/issues/new?template=feature_request.md)**.
+This 30-day Evaluation Preview exists to gather blunt real-world feedback before v1:
+- Join the pinned feedback thread: **[Issue #1 — Welcome & Feedback](https://github.com/MlkBlk-IT/ACT-AI/issues/1)**
+- Report a bug: **[Bug Report](https://github.com/MlkBlk-IT/ACT-AI/issues/new?template=bug_report.md)**
+- Request macOS/Linux or a feature: **[Feature Request](https://github.com/MlkBlk-IT/ACT-AI/issues/new?template=feature_request.md)**
 
 ---
 
 ## License
 
 Copyright © 2026 Malik Belkacemi (`MLKBLK-IT`). **All Rights Reserved.**  
-Distributed under the [ACT-AI Free Preview Binary Evaluation License](LICENSE) (30-day personal evaluation; reverse engineering, redistribution, and commercial resale prohibited).
+Distributed under the [ACT-AI 30-Day Evaluation Preview Binary License](LICENSE) (network/security auditing explicitly permitted; reverse engineering, patching, and redistribution prohibited).
