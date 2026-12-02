@@ -136,3 +136,7 @@ This 30-day Evaluation Preview exists to gather blunt real-world feedback before
 
 Copyright © 2026 Malik Belkacemi (`MLKBLK-IT`). **All Rights Reserved.**  
 Distributed under the [ACT-AI 30-Day Evaluation Preview Binary License](LICENSE) (network/security auditing explicitly permitted; reverse engineering, patching, and redistribution prohibited).
+
+---
+
+<sub>Designed & orchestrated by **Malik Belkacemi ([MlkBlk-IT](https://github.com/MlkBlk-IT))** — IT student & hybrid AI systems/product builder in Montréal (CPU-only, `$0` budget, AI-assisted & runtime-verified).</sub>
