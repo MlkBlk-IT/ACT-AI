@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 360" width="1400" height="360" role="img" aria-labelledby="t d">
+  <title id="t">ACT-AI — Local-First AI Model Manager &amp; Global AI Intelligence</title>
+  <desc id="d">ACT-AI native Windows desktop command center for local LLMs, supply-chain security, and global AI news</desc>
+  <defs>
+    <style>
+      .orb1 { animation: drift1 13s ease-in-out infinite; transform-origin: 1160px 60px; }
+      .orb2 { animation: drift2 15s ease-in-out infinite; transform-origin: 1270px 310px; }
+      .orb3 { animation: drift1 17s ease-in-out infinite reverse; transform-origin: 960px 340px; }
+      .flow1 { stroke-dasharray: 42 380; animation: flowA 4.2s linear infinite; }
+      .flow2 { stroke-dasharray: 38 400; animation: flowB 5.0s linear infinite; }
+      .flow3 { stroke-dasharray: 32 320; animation: flowC 3.8s linear infinite; }
+      .ring1 { animation: radar 3.6s ease-out infinite; transform-origin: 1030px 210px; }
+      .ring2 { animation: radar 3.6s ease-out 1.2s infinite; transform-origin: 1170px 124px; }
+      .ring3 { animation: radar 3.6s ease-out 2.4s infinite; transform-origin: 1280px 232px; }
+      .live-dot { animation: livePulse 2.4s ease-in-out infinite; transform-origin: 114px 67px; }
+      @keyframes drift1 { 0%,100% { transform: translate(0,0) scale(1); opacity:.32; } 50% { transform: translate(-12px,8px) scale(1.06); opacity:.42; } }
+      @keyframes drift2 { 0%,100% { transform: translate(0,0) scale(1); opacity:.24; } 50% { transform: translate(10px,-10px) scale(1.08); opacity:.34; } }
+      @keyframes flowA { from { stroke-dashoffset: 422; } to { stroke-dashoffset: 0; } }
+      @keyframes flowB { from { stroke-dashoffset: 438; } to { stroke-dashoffset: 0; } }
+      @keyframes flowC { from { stroke-dashoffset: 352; } to { stroke-dashoffset: 0; } }
+      @keyframes radar { 0% { transform: scale(1); opacity:.65; } 100% { transform: scale(2.3); opacity:0; } }
+      @keyframes livePulse { 0%,100% { opacity:1; transform:scale(1); } 50% { opacity:.4; transform:scale(.82); } }
+      @media (prefers-reduced-motion: reduce) {
+        .orb1,.orb2,.orb3,.flow1,.flow2,.flow3,.ring1,.ring2,.ring3,.live-dot { animation: none !important; }
+      }
+    </style>
+    <clipPath id="clip"><rect width="1400" height="360" rx="34"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#091021"/>
+      <stop offset=".55" stop-color="#0d1a38"/>
+      <stop offset="1" stop-color="#11244d"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset=".48" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="prism" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset=".5" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".03"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".08"/>
+    </linearGradient>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#ffffff" fill-opacity=".13"/>
+    </pattern>
+    <radialGradient id="maskG" cx="76%" cy="48%" r="54%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
+      <stop offset=".65" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="dotMask"><rect width="1400" height="360" fill="url(#maskG)"/></mask>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="46"/></filter>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1400" height="360" fill="url(#bg)"/>
+    <rect width="1400" height="360" fill="url(#dots)" mask="url(#dotMask)"/>
+    <circle class="orb1" cx="1160" cy="60" r="170" fill="#38bdf8" opacity=".30" filter="url(#blur)"/>
+    <circle class="orb2" cx="1270" cy="310" r="150" fill="#c084fc" opacity=".24" filter="url(#blur)"/>
+    <circle class="orb3" cx="960" cy="340" r="130" fill="#fde68a" opacity=".18" filter="url(#blur)"/>
+
+    <!-- Signal Topology -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M940 295 C1020 100 1190 95 1300 225" stroke="#38bdf8" stroke-width="2" opacity=".32"/>
+      <path d="M1000 325 C1110 155 1230 155 1350 265" stroke="#c084fc" stroke-width="2" opacity=".32"/>
+      <path d="M1085 72 C1130 190 1260 212 1326 98" stroke="#fde68a" stroke-width="2" opacity=".32"/>
+      <path class="flow1" d="M940 295 C1020 100 1190 95 1300 225" stroke="#38bdf8" stroke-width="2.8"/>
+      <path class="flow2" d="M1000 325 C1110 155 1230 155 1350 265" stroke="#c084fc" stroke-width="2.6"/>
+      <path class="flow3" d="M1085 72 C1130 190 1260 212 1326 98" stroke="#fde68a" stroke-width="2.6"/>
+    </g>
+
+    <g fill="none" stroke-width="1.4">
+      <circle class="ring1" cx="1030" cy="210" r="11" stroke="#38bdf8"/>
+      <circle class="ring2" cx="1170" cy="124" r="11" stroke="#fde68a"/>
+      <circle class="ring3" cx="1280" cy="232" r="11" stroke="#c084fc"/>
+    </g>
+
+    <g>
+      <circle cx="1030" cy="210" r="11" fill="#091021" stroke="#ffffff" stroke-opacity=".8" stroke-width="2"/>
+      <circle cx="1030" cy="210" r="4.2" fill="#38bdf8"/>
+      <circle cx="1170" cy="124" r="11" fill="#091021" stroke="#ffffff" stroke-opacity=".8" stroke-width="2"/>
+      <circle cx="1170" cy="124" r="4.2" fill="#fde68a"/>
+      <circle cx="1280" cy="232" r="11" fill="#091021" stroke="#ffffff" stroke-opacity=".8" stroke-width="2"/>
+      <circle cx="1280" cy="232" r="4.2" fill="#c084fc"/>
+    </g>
+
+    <rect y="352" width="1400" height="8" fill="url(#accentBar)"/>
+  </g>
+
+  <rect x="1" y="1" width="1398" height="358" rx="33" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+
+  <!-- ACT-AI Prism Emblem -->
+  <g transform="translate(88 106)">
+    <rect x="0" y="0" width="92" height="92" rx="24" fill="rgba(56,189,248,0.12)" stroke="url(#prism)" stroke-width="3"/>
+    <path d="M46 18L73 72H61L54.8 59H37.2L31 72H19L46 18Z" fill="rgba(255,255,255,0.14)" stroke="url(#prism)" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M41.5 49H50.5L46 39L41.5 49Z" fill="#fde68a"/>
+  </g>
+
+  <g font-family="Inter,'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,Arial,sans-serif">
+    <!-- Top Pill -->
+    <rect x="92" y="50" width="332" height="34" rx="17" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
+    <circle cx="114" cy="67" r="7.5" fill="#fde68a" fill-opacity=".20"/>
+    <circle class="live-dot" cx="114" cy="67" r="4.2" fill="#fde68a"/>
+    <text x="132" y="72.5" font-size="13.5" font-weight="700" letter-spacing="1.6" fill="#fde68a">v3.0.0 FREE PREVIEW · 30-DAY EVAL</text>
+
+    <!-- Title -->
+    <text x="204" y="170" font-size="88" font-weight="800" letter-spacing="-2" fill="#ffffff">ACT-<tspan fill="#38bdf8">AI</tspan></text>
+    <text x="206" y="208" font-size="22" font-weight="500" fill="#cbd5e1">Local-First AI Model Manager · Supply-Chain Security · Global AI Wire</text>
+
+    <!-- Feature Pills -->
+    <rect x="92" y="248" width="218" height="40" rx="20" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
+    <circle cx="114" cy="268" r="5" fill="#38bdf8"/>
+    <text x="130" y="274" font-size="15.5" font-weight="600" fill="#eaf1ff">140+ Global Sources</text>
+
+    <rect x="326" y="248" width="248" height="40" rx="20" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
+    <circle cx="348" cy="268" r="5" fill="#fde68a"/>
+    <text x="364" y="274" font-size="15.5" font-weight="600" fill="#eaf1ff">5,890+ Models · HW Fit</text>
+
+    <rect x="590" y="248" width="276" height="40" rx="20" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
+    <circle cx="612" cy="268" r="5" fill="#c084fc"/>
+    <text x="628" y="274" font-size="15.5" font-weight="600" fill="#eaf1ff">Trust Grades A–F · MCP</text>
+
+    <text x="92" y="328" font-size="13" font-weight="600" letter-spacing="2" fill="#7ea0c9">ZERO ADS · ZERO CLOUD ACCOUNT · WINDOWS x64 NATIVE · BY MLKBLK-IT</text>
+  </g>
+</svg>

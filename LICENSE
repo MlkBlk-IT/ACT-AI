@@ -1,0 +1,30 @@
+ACT-AI — Free Preview Binary Evaluation License (30-Day Evaluation)
+Copyright (c) 2026 Malik Belkacemi (MLKBLK-IT). All Rights Reserved.
+
+1. Scope & Ownership
+   ACT-AI ("the Software") is proprietary software owned exclusively by Malik Belkacemi (MLKBLK-IT).
+   All rights, title, and intellectual property rights in the Software, its compiled binaries,
+   embedded user interface, trademarks, and documentation remain the sole property of the owner.
+
+2. Grant of Limited Evaluation License
+   You are granted a limited, non-exclusive, non-transferable, revocable license to download,
+   install, and evaluate the ACT-AI Free Preview binary (`ACT-AI.exe`) on your personal Windows
+   machine solely for testing and evaluation for up to thirty (30) days from the build date.
+
+3. Strict Restrictions
+   You may NOT:
+   - Reverse engineer, decompile, disassemble, inspect, or attempt to derive source code or
+     embedded frontend assets from `ACT-AI.exe` or its accompanying libraries.
+   - Modify, patch, bypass, or disable the 30-day evaluation limit or edition restrictions.
+   - Copy, redistribute, mirror, resell, sublicense, rent, or bundle the Software in whole or in part.
+   - Use the Free Preview binary for commercial production deployments or managed services (MSP).
+
+4. Termination
+   This evaluation license terminates automatically upon expiration of the 30-day evaluation window
+   or immediately if you breach any restriction above.
+
+5. Disclaimer of Warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+   BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+   NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+   OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
