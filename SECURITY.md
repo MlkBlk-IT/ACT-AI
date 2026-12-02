@@ -16,7 +16,7 @@ Because **ACT-AI** audits AI model supply chains while distributing a closed-sou
   ```powershell
   Get-FileHash .\ACT-AI-v3.0.0-preview-win64.zip -Algorithm SHA256
   ```
-- **VirusTotal Reference:** Initial `v3.0.0-preview` build (`bfc27822...`) scored [1/65 on VirusTotal](https://www.virustotal.com/gui/file/bfc27822bc967ff5824648b6c90724461ecc8fc9b22d17e87e01921969c2f047) (`0` detections from Microsoft Defender, CrowdStrike Falcon, SentinelOne, BitDefender, ESET-NOD32, and Malwarebytes; single generic `Bkav Pro` false positive on unsigned PyInstaller archive). Current hotfix build (`7059fe2b...`) is pending fresh re-upload to VirusTotal — feel free to scan independently.
+- **Public VirusTotal Scan (`v3.0.0-preview`, SHA-256 `7059fe2b...`):** [1/43 live report](https://www.virustotal.com/gui/file/7059fe2b6ddab5d327b330ef8ad0097343a92b4b5bdde51a2b6fd2eb8fc13d3d) — `0` detections from Microsoft Defender, CrowdStrike Falcon, SentinelOne (Static ML), and Malwarebytes; single generic false positive from `Bkav Pro` (`W32.Malware.2628120B`) on the unsigned archive.
 - **Network & Process Auditing Explicitly Allowed:** Under Section 3 of [LICENSE](LICENSE), you are explicitly allowed to run **Wireshark, Process Monitor (Procmon), Sysmon, firewall logs, or VirusTotal** against `ACT-AI.exe` to confirm zero telemetry and inspect every outbound connection.
 - **Code Signing Roadmap:** This early preview binary is **not Authenticode-signed yet** (`Windows SmartScreen` will prompt). Microsoft Azure Artifact Signing is planned prior to the public v1 release.
 
