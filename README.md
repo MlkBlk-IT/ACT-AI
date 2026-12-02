@@ -9,7 +9,7 @@
 [![Release](https://img.shields.io/badge/30--Day_Evaluation_Preview-v3.0.0--preview-eab308?style=for-the-badge&logo=github&labelColor=091021)](https://github.com/MlkBlk-IT/ACT-AI/releases)
 [![Expires](https://img.shields.io/badge/Build_Valid_Until-2027--01--01_UTC-64748b?style=for-the-badge&labelColor=091021)](LICENSE)
 [![Platform](https://img.shields.io/badge/Windows_10%2F11_x64-0ea5e9?style=for-the-badge&labelColor=091021)](#system-requirements)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-1%2F65_(Bkav_FP)-22c55e?style=for-the-badge&logo=virustotal&logoColor=white&labelColor=091021)](https://www.virustotal.com/gui/file/bfc27822bc967ff5824648b6c90724461ecc8fc9b22d17e87e01921969c2f047)
+[![SHA256](https://img.shields.io/badge/SHA--256-Verified-22c55e?style=for-the-badge&labelColor=091021)](#download-verify--run)
 [![Verify](https://img.shields.io/badge/Network_Audit-Explicitly_Permitted-22c55e?style=for-the-badge&labelColor=091021)](SECURITY.md)
 
 <br/>
@@ -80,13 +80,13 @@ These screenshots were captured directly from the compiled **`v3.0.0-preview`** 
    ```powershell
    Get-FileHash .\ACT-AI-v3.0.0-preview-win64.zip -Algorithm SHA256
    ```
-   Expected (`v3.0.0-preview`): `bfc27822bc967ff5824648b6c90724461ecc8fc9b22d17e87e01921969c2f047`
+   Expected (`v3.0.0-preview`): `7059fe2b6ddab5d327b330ef8ad0097343a92b4b5bdde51a2b6fd2eb8fc13d3d`
 3. Extract and launch **`ACT-AI.exe`**.
 
 ### Windows SmartScreen & Independent Auditing
 - **Unsigned Preview Binary:** This preview is **not Authenticode code-signed yet** (Azure Artifact Signing is planned for the v1 public release), so Windows SmartScreen will show *"Windows protected your PC"*.
 - **Verify Independently:**
-  - **VirusTotal Report (`1/65`):** [View full scan](https://www.virustotal.com/gui/file/bfc27822bc967ff5824648b6c90724461ecc8fc9b22d17e87e01921969c2f047) — `0` detections from **Microsoft Defender, CrowdStrike Falcon, SentinelOne, BitDefender, ESET-NOD32, and Malwarebytes** (`ACT-AI.exe` & `acta.cp312-win_amd64.pyd` have `0` detections; single generic `Bkav Pro` false positive on the unsigned zip archive).
+  - **SHA-256 & VirusTotal:** Match `SHA256SUMS.txt` above (`7059fe2b...`). Previous identical-stack build (`bfc27822...`) scored [1/65 on VirusTotal](https://www.virustotal.com/gui/file/bfc27822bc967ff5824648b6c90724461ecc8fc9b22d17e87e01921969c2f047) (`0` detections from Microsoft Defender, CrowdStrike Falcon, SentinelOne, BitDefender, ESET-NOD32, and Malwarebytes; single `Bkav Pro` FP on unsigned zip). You are explicitly encouraged to scan the updated zip on VirusTotal yourself.
   - **Network Auditing:** Feel free to inspect all outbound traffic with **Wireshark / Process Monitor** against our complete [Outbound Domain Manifest](SECURITY.md#2-complete-outbound-network-domain-manifest) — explicitly permitted by [LICENSE Section 3](LICENSE).
 
 ---
