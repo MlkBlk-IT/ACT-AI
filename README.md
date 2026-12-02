@@ -9,6 +9,7 @@
 [![Release](https://img.shields.io/badge/30--Day_Evaluation_Preview-v3.0.0--preview-eab308?style=for-the-badge&logo=github&labelColor=091021)](https://github.com/MlkBlk-IT/ACT-AI/releases)
 [![Expires](https://img.shields.io/badge/Build_Valid_Until-2027--01--01_UTC-64748b?style=for-the-badge&labelColor=091021)](LICENSE)
 [![Platform](https://img.shields.io/badge/Windows_10%2F11_x64-0ea5e9?style=for-the-badge&labelColor=091021)](#system-requirements)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-1%2F65_(Bkav_FP)-22c55e?style=for-the-badge&logo=virustotal&logoColor=white&labelColor=091021)](https://www.virustotal.com/gui/file/bfc27822bc967ff5824648b6c90724461ecc8fc9b22d17e87e01921969c2f047)
 [![Verify](https://img.shields.io/badge/Network_Audit-Explicitly_Permitted-22c55e?style=for-the-badge&labelColor=091021)](SECURITY.md)
 
 <br/>
@@ -84,7 +85,9 @@ These screenshots were captured directly from the compiled **`v3.0.0-preview`** 
 
 ### Windows SmartScreen & Independent Auditing
 - **Unsigned Preview Binary:** This preview is **not Authenticode code-signed yet** (Azure Artifact Signing is planned for the v1 public release), so Windows SmartScreen will show *"Windows protected your PC"*.
-- **Verify Independently:** Check the SHA-256 above, scan the zip on VirusTotal, and feel free to inspect all outbound traffic with **Wireshark / Process Monitor** against our complete [Outbound Domain Manifest](SECURITY.md#2-complete-outbound-network-domain-manifest) — explicitly permitted by [LICENSE Section 3](LICENSE).
+- **Verify Independently:**
+  - **VirusTotal Report (`1/65`):** [View full scan](https://www.virustotal.com/gui/file/bfc27822bc967ff5824648b6c90724461ecc8fc9b22d17e87e01921969c2f047) — `0` detections from **Microsoft Defender, CrowdStrike Falcon, SentinelOne, BitDefender, ESET-NOD32, and Malwarebytes** (`ACT-AI.exe` & `acta.cp312-win_amd64.pyd` have `0` detections; single generic `Bkav Pro` false positive on the unsigned zip archive).
+  - **Network Auditing:** Feel free to inspect all outbound traffic with **Wireshark / Process Monitor** against our complete [Outbound Domain Manifest](SECURITY.md#2-complete-outbound-network-domain-manifest) — explicitly permitted by [LICENSE Section 3](LICENSE).
 
 ---
 

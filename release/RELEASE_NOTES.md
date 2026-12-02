@@ -21,5 +21,6 @@
 
 ## Verification & Footprint
 - **SHA-256 (`ACT-AI-v3.0.0-preview-win64.zip`):** `bfc27822bc967ff5824648b6c90724461ecc8fc9b22d17e87e01921969c2f047`
+- **VirusTotal Scan (`1/65`):** [Full VirusTotal Report](https://www.virustotal.com/gui/file/bfc27822bc967ff5824648b6c90724461ecc8fc9b22d17e87e01921969c2f047) — `0` detections from Microsoft Defender, CrowdStrike Falcon, SentinelOne, BitDefender, ESET-NOD32, and Malwarebytes (single generic `Bkav Pro` false positive on the unsigned archive).
 - **Measured Footprint (Windows 11 x64):** `ACT-AI.exe` process `~153 MB` RAM measured; total working set including Windows WebView2 UI child processes typically `250–400 MB`.
 - **Unsigned Preview Binary:** Windows SmartScreen will prompt until Azure Artifact Signing is added for v1. Verify the SHA-256 hash above before running.
